@@ -1,0 +1,25 @@
+{
+  "name": "刘晓艳行动",
+  "short_name": "刘晓艳行动",
+  "description": "把背单词做成射击闯关：答对开火、错词留级、干员养成、远征推图。",
+  "lang": "zh-CN",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5faf7",
+  "theme_color": "#0b8f5e",
+  "icons": [
+    {
+      "src": "assets/images/logo.png",
+      "sizes": "256x256",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/images/apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
